@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting - SMM APP</title>
+<style>
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1f2933; background: #f6f7f9; }
+main { max-width: 34rem; margin: 3rem auto; padding: 1.5rem 1.75rem; background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; }
+h1 { font-size: 1.4rem; margin: 0 0 .75rem; }
+a { color: #0b5cad; }
+</style>
+</head>
+<body>
+<!-- Sign-in return page. It only forwards a TikTok login result to the owner's own app at 127.0.0.1. -->
+<main>
+<h1>Connecting your account&hellip;</h1>
+<p id="msg">Sending you back to SMM APP on this computer. If nothing happens, make sure the app is running, then reload this page.</p>
+<p><a href="index.html">SMM APP home</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+<noscript><p>This page needs JavaScript to finish connecting. Turn it on and reload.</p></noscript>
+</main>
+<script>
+(function () {
+  // Fixed destination: the owner's own app. Nothing is sent anywhere else.
+  var target = "http://127.0.0.1:3000/api/auth/tiktok/callback";
+  var allowed = ["code", "state", "scopes", "error", "error_description"];
+  var from = new URLSearchParams(window.location.search);
+  var to = new URLSearchParams();
+  allowed.forEach(function (k) { if (from.has(k)) to.set(k, from.get(k)); });
+  if (![].concat(Array.from(to.keys())).length) {
+    document.getElementById("msg").textContent = "Nothing to connect: this page is opened by TikTok after you sign in.";
+    return;
+  }
+  window.location.replace(target + "?" + to.toString());
+})();
+</script>
+</body>
+</html>
