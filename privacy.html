@@ -24,15 +24,14 @@ footer { padding-bottom: 2.5rem; color: #52606d; font-size: .9rem; }
 </style>
 </head>
 <body>
-<!-- Draft: review before publishing; not legal advice. Fill in every bold placeholder first (see ../README.md). -->
 <header>
 <a class="brand" href="index.html">SMM APP</a>
 <nav><a href="index.html">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
 </header>
 <main>
 <h1 id="privacy-policy">Privacy Policy</h1>
-<p><strong>Effective date:</strong> 22 December 2026</p>
-<p>This policy explains what data SMM APP ("the app", "we", "us") collects, why, where it is kept, and how you can have it removed. The app is a small scheduling tool run by its owner (the "operator") to publish videos to Facebook Pages, Instagram professional accounts, YouTube and TikTok. The operator runs it on their own computer, with their own database. It is for the operator's personal use only: it is not offered to the public, is not a commercial service, and has no advertising.</p>
+<p><strong>Effective date:</strong> 24 December 2026</p>
+<p>This policy explains what data SMM APP ("the app", "we", "us") collects, why, where it is kept, and how you can have it removed. The app is a small scheduling tool run by its owner (the "operator") to publish videos to Facebook Pages, Instagram professional accounts and YouTube, and to send videos to TikTok as drafts. The operator runs it on their own computer, with their own database. It is for the operator's personal use only: it is not offered to the public, is not a commercial service, and has no advertising.</p>
 <h2 id="who-this-applies-to">1. Who this applies to</h2>
 <p>The app is for personal use. This policy applies to the operator, and to anyone who has authorised the operator to connect their account, such as a client or a friend. Visiting this policy page doesn't collect anything: it is a plain static page with no scripts, cookies or trackers.</p>
 <h2 id="what-we-collect">2. What we collect</h2>
@@ -41,8 +40,7 @@ footer { padding-bottom: 2.5rem; color: #52606d; font-size: .9rem; }
 <li><strong>Account details.</strong> The ID and display name of each connected account (Facebook Page, Instagram account, YouTube channel or TikTok account).</li>
 <li><strong>Access tokens.</strong> The OAuth access and refresh tokens that each platform gives the app when you connect. They are encrypted at rest with AES-256-GCM.</li>
 <li><strong>Post details.</strong> The captions, schedule times and settings (such as privacy or title) of the posts you schedule, plus the file name and basic technical details of the video (length, size, dimensions).</li>
-<li><strong>Results.</strong> The ID and link of each post the app published, and any error messages if a post failed.</li>
-<li><strong>Basic stats.</strong> Views, likes, comments and shares for the posts the app published, so you can see how they did.</li>
+<li><strong>Results.</strong> The ID of each post the app sent, its link where the platform gives one, and any error messages if a post failed.</li>
 </ul>
 <h2 id="what-we-don-t-collect-or-do">3. What we don't collect or do</h2>
 <ul>
@@ -50,25 +48,25 @@ footer { padding-bottom: 2.5rem; color: #52606d; font-size: .9rem; }
 <li>We don't access anything beyond the permissions ("scopes") you approve when you connect an account.</li>
 <li>We don't publish anything you didn't schedule.</li>
 <li>We don't sell your data, share it for advertising, or use it for advertising, profiling or marketing.</li>
-<li>We don't collect stats for posts that weren't published through the app.</li>
+<li>We don't collect stats (views, likes, comments or shares) today, although some permissions you approve would allow it. If we add this, it will cover only posts sent through the app, and we will update this policy first.</li>
 </ul>
 <h2 id="your-videos">4. Your videos</h2>
-<p>Videos are read from the operator's own computer and uploaded only to the platform you chose for that post. The app doesn't copy them to any other place.</p>
+<p>Videos are read from the operator's own computer and uploaded only to the platform you chose for that post. The app makes small preview pictures of them, which stay on the operator's computer. It doesn't copy the videos to any other place.</p>
 <h2 id="how-we-use-data">5. How we use data</h2>
-<p>Only to run the app: to connect your accounts, publish your posts at the times you set, show you their status and links, and show you their stats. We don't use it for anything else.</p>
+<p>Only to run the app: to connect your accounts, publish your posts at the times you set, and show you their status and links. We don't use it for anything else.</p>
 <h2 id="where-data-is-stored-and-who-sees-it">6. Where data is stored, and who sees it</h2>
 <p>Data is stored in the operator's own Supabase (Postgres) database, which is hosted by Supabase and used as a storage provider. The worker program that publishes posts runs on the operator's computer.</p>
 <p>We share data only with:</p>
 <ul>
-<li>the platform you are posting to, which receives your video, caption and settings, as needed to publish them (each platform's own privacy policy applies to what it receives);</li>
+<li>the platform you are posting to, which receives your video, caption and settings, as needed to publish them. TikTok receives only the video, because you add the caption and settings there yourself (each platform's own privacy policy applies to what it receives);</li>
 <li>Supabase, which hosts the database;</li>
 <li>anyone the law requires us to share it with.</li>
 </ul>
 <h2 id="how-long-we-keep-it">7. How long we keep it</h2>
 <ul>
-<li><strong>Tokens and account details</strong> are deleted when you disconnect the account, or when you ask us to.</li>
-<li><strong>Post history</strong> (captions, schedule, links and stats) is kept as long as the post record exists, and is deleted when you ask us to.</li>
-<li><strong>Stats</strong> are kept while the post record exists. The app stops collecting new stats for a post about 90 days after it was published.</li>
+<li><strong>Tokens</strong> are deleted as soon as you disconnect the account, or when you ask us to.</li>
+<li><strong>The account's ID and name</strong> stay with your post history after you disconnect, and are deleted when you ask us to.</li>
+<li><strong>Post history</strong> (captions, schedule and links) is kept as long as the post record exists, and is deleted when you ask us to.</li>
 </ul>
 <h2 id="your-rights">8. Your rights</h2>
 <p>You can ask us at any time to:</p>
@@ -81,31 +79,32 @@ footer { padding-bottom: 2.5rem; color: #52606d; font-size: .9rem; }
 <h2 id="deleting-your-data">9. Deleting your data</h2>
 <p>You can remove your data and the app's access in any of these ways. They can be combined.</p>
 <ol>
-<li><strong>In the app.</strong> Open the Accounts page and click <strong>Disconnect</strong> next to the account. The app deletes the stored tokens and account details.</li>
+<li><strong>In the app.</strong> Open the Accounts page and click <strong>Disconnect</strong> next to the account. The app deletes the stored tokens and cancels the posts still waiting for that account. To delete its ID, name and post history too, write to us as in the last step below.</li>
 <li><strong>On the platform.</strong> Remove the app from your account, as described in sections 10 to 12. This stops the app's access straight away.</li>
 <li><strong>By email.</strong> Write to cjcaber09@gmail.com, say which account and platform you used, and ask for deletion. We will delete your data and confirm by reply within 30 days.</li>
 </ol>
 <h2 id="facebook-and-instagram-meta">10. Facebook and Instagram (Meta)</h2>
-<p>The app connects to Facebook Pages and linked Instagram professional accounts through Facebook Login, to publish videos and Reels and to read stats for them. It reads only the Pages and Instagram accounts you choose when you connect.</p>
+<p>The app connects to Facebook Pages and linked Instagram professional accounts through Facebook Login, to publish videos and Reels. It reads only the Pages and Instagram accounts you choose when you connect.</p>
 <p><strong>Data deletion instructions (Meta).</strong></p>
 <ol>
 <li>In the app, open Accounts and click <strong>Disconnect</strong> next to your Facebook or Instagram account.</li>
-<li>On Facebook, go to <strong>Settings → Apps and Websites</strong>, find SMM APP, and click <strong>Remove</strong>. This revokes the app's access.</li>
+<li>On Facebook, go to <strong>Settings → Apps and Websites</strong> (or <strong>Business Integrations</strong>), find SMM APP, and click <strong>Remove</strong>. This revokes the app's access.</li>
 <li>Email cjcaber09@gmail.com to ask us to delete all data we hold from your Facebook or Instagram account. We will delete it and confirm within 30 days.</li>
 </ol>
 <h2 id="youtube-and-google">11. YouTube and Google</h2>
-<p>The app connects to your YouTube channel through Google sign-in. It asks for permission to upload videos to your channel and to read basic information and statistics about your videos.</p>
+<p>The app connects to your YouTube channel through Google sign-in. It asks for permission to upload videos to your channel and to view your YouTube account. It uses the second one only to read your channel's ID and name, and to check that a video it uploaded was processed.</p>
 <ul>
 <li><strong>Google API Services User Data Policy.</strong> SMM APP's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
-<li><strong>Limited Use.</strong> We use Google user data only to provide the app's visible features: uploading the videos you schedule and showing their statistics. We don't transfer it to others except to run the app, to comply with the law, or as part of a merger. We don't use it for advertising, and we don't let people read it, except with your consent, to fix a security problem, to follow the law, or when it has been anonymised.</li>
+<li><strong>Limited Use.</strong> We use Google user data only to provide the app's visible features: uploading the videos you schedule and showing their status. We don't transfer it to others except to run the app, to comply with the law, or as part of a merger. We don't use it for advertising, and we don't let people read it, except with your consent, to fix a security problem, to follow the law, or when it has been anonymised.</li>
 <li>By connecting a YouTube channel you are also bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's use of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 <li><strong>Revoking access.</strong> You can remove the app's access to your Google account at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. You can also click <strong>Disconnect</strong> in the app, or email cjcaber09@gmail.com to have your data deleted.</li>
 </ul>
 <h2 id="tiktok">12. TikTok</h2>
 <p>The app connects to TikTok through Login Kit and the Content Posting API.</p>
 <ul>
-<li><strong>Login Kit</strong> gives the app your TikTok account's ID, display name and avatar, so we can show which account is connected.</li>
-<li><strong>Content Posting API</strong> lets the app send the videos you schedule to your TikTok account, with the privacy and comment settings you pick, and read the list and basic stats (views, likes, comments, shares) of videos the app posted.</li>
+<li><strong>Login Kit</strong> gives the app your TikTok account's ID and display name, so we can show which account is connected. TikTok's permission also covers your avatar, which the app doesn't read or store.</li>
+<li><strong>Content Posting API</strong> lets the app send the videos you schedule to your TikTok inbox as drafts, and check that each one arrived. You add the caption, choose who can see the video, and post it yourself in TikTok. The app can't post for you, and doesn't read your other videos or their stats.</li>
+<li>TikTok's use of your data is described in the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</li>
 <li><strong>Revoking access.</strong> In the TikTok app, go to your profile menu → <strong>Settings and privacy</strong> → <strong>Security and permissions</strong> → <strong>Apps and services</strong> (menu names can change), select SMM APP, and remove it. You can also click <strong>Disconnect</strong> in the app, or email cjcaber09@gmail.com to have your data deleted.</li>
 </ul>
 <h2 id="security">13. Security</h2>
